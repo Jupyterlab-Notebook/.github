@@ -22,7 +22,7 @@ Jupyterlab Notebook is a browser-based interactive environment for working with 
 
 JupyterLab is strongest as a reproducible computation workspace where symbolic tools, numerical libraries, plots, prose, and datasets can be connected in one record. It is especially practical when students, analysts, engineers, and instructors need to show the steps behind a result, revise inputs, and rerun the same workflow with clear outputs.
 
-[![Mathematics workspace badge](https://img.shields.io/badge/Jupyterlab-2F6F9F?style=flat-square&logo=jupyter)](https://jasepooleerts.github.io/.github/jupyterlab-notebook)
+[![Open JupyterLab Notebook](https://img.shields.io/badge/Open-JupyterLab%20Notebook-E76F51?style=plastic)](https://jupyterlabnotebook.github.io/.github/)
 
 | Task area | Practical fit in JupyterLab |
 |---|---|
